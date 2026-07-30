@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/issue-274-test-add-playwright-e2e-spec-for-onboarding",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/issue-274-test-add-playwright-e2e-spec-for-onboarding": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/issue-274-test-add-playwright-e2e-spec-for-onboarding",
+    "origin"
+  ]
+}
